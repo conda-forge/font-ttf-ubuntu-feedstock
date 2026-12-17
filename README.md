@@ -11,7 +11,6 @@ Summary: The Ubuntu Font Family
 
 A unique, custom designed font that has a very distinctive look and feel.
 
-
 Current build status
 ====================
 
